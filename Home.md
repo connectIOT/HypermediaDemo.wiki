@@ -7,7 +7,7 @@ MachineHypermediaToolkit is an experimental implementation of a web scalable hyp
 The demonstrator and toolkit includes a system level framework of tools to demonstrate the entire hypermedia "life cycle" in the system, from modeling tools used to construct consistent hypermedia design patterns and vocabularies, to client side scripting engines that use hypermedia as a universal pluggability layer between applications and things.
 
 ## There are four areas of development
-### Hypermedia Design 
+### Hypermedia Design of the Web API
 * How content formats, resource types, and collections are used
 * How discovery is driven by HATEOAS
 * How application interaction is driven by HATEOAS
