@@ -1,4 +1,4 @@
-### Here is a list of resources used in the demo and reference resources 
+## ### Here is a list of resources used in the demo and reference resources 
 
 [Slide presentation describing the system architecture and demo]
 (http://www.slideshare.net/michaeljohnkoster/hypermedia-system-architecture-for-a-web-of-things-56982166)
