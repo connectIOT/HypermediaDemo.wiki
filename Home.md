@@ -27,9 +27,9 @@ The demonstrator and toolkit includes a system level framework of tools to demon
 * Deferred interface allows chaining of asynchronous requests/response handlers
 
 ### Abstraction of REST Protocols
-Common CRUD definition 
-Normalizes between HTTP and CoAP REST protocols, adds REST layer to websockets, MQTT
-Enables web linking across different protocols 
+* Common CRUD definition 
+* Normalizes between HTTP and CoAP REST protocols, adds REST layer to websockets, MQTT
+* Enables web linking across different protocols 
 
 
 [(Index of resources)](https://github.com/connectIOT/HypermediaDemo/wiki/Resources)
