@@ -26,4 +26,4 @@
 
 
 
-[Home](https://github.com/connectIOT/HypermediaDemo/wiki)
+[(Home)](https://github.com/connectIOT/HypermediaDemo/wiki)
