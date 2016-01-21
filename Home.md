@@ -20,6 +20,16 @@ The demonstrator and toolkit includes a system level framework of tools to demon
 * Hypermedia resource templates are generated from models
 * Public resource for schemas and example models at http://thingschema.org
 
+### Thing Object Model and Program API for scripting application logic
+* Discovery using filter templates to select resource types
+* Thing Object Model renders an abstract interface to discovered resources
+* Program API is based on events, actions, and properties
+* Deferred interface allows chaining of asynchronous requests/response handlers
+
+### Abstraction of REST Protocols
+Common CRUD definition 
+Normalizes between HTTP and CoAP REST protocols, adds REST layer to websockets, MQTT
+Enables web linking across different protocols 
 
 
 [(Index of resources)](https://github.com/connectIOT/HypermediaDemo/wiki/Resources)
