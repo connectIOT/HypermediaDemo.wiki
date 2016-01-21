@@ -1,3 +1,3 @@
-Overview of this resource:
+### Overview of this resource
 
-[Index of resources](https://github.com/connectIOT/HypermediaDemo/wiki/Resources)
+[(Index of resources)](https://github.com/connectIOT/HypermediaDemo/wiki/Resources)
