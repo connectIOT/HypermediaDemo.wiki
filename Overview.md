@@ -21,9 +21,9 @@ The demonstrator and toolkit includes a system level framework of tools to demon
 * Public resource for schemas and example models at http://thingschema.org
 
 ### Thing Object Model and Program API for scripting application logic
-* Discovery using filter templates to select resource types
-* Thing Object Model renders an abstract interface to discovered resources
-* Program API is based on events, actions, and properties
+* High level Program API based on events, actions, and properties
+* Discovery using filter templates to select resource types from schema vocabulary
+* Thing Object Model renders an abstract interface to events, actions, and properties
 * Deferred interface allows chaining of asynchronous requests/response handlers
 
 ### Abstraction of REST Protocols
