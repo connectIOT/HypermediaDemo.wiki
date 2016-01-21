@@ -1,4 +1,4 @@
-### Overview of this resource
+## ### Overview of this resource
 
 This is the home of the MachineHypermediaToolkit demonstrator and evaluation guide.
 
