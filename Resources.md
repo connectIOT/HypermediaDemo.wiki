@@ -1,4 +1,4 @@
-Here is a list of resources used in the demo and reference resources 
+### Here is a list of resources used in the demo and reference resources 
 
 [Slide presentation describing the system architecture and demo]
 (http://www.slideshare.net/michaeljohnkoster/hypermedia-system-architecture-for-a-web-of-things-56982166)
@@ -9,7 +9,7 @@ Here is a list of resources used in the demo and reference resources
 [Article describing how the hypermedia and content formats work]
 (http://iot-datamodels.blogspot.com/2015/10/hypermedia-design-for-machine-interfaces.html)
 
-IETF Specification RFCs and Drafts:
+### IETF Specification RFCs and Drafts:
 
 [CoRE Interfaces (Hypermedia Collection)]
 (https://datatracker.ietf.org/doc/draft-ietf-core-interfaces/)
