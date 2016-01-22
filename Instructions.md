@@ -18,7 +18,7 @@ For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: 
 Then you can use the relative reference returned to construct the URL for the next step"
 
 GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and get links to its (subresource) capabilities:
-
+> 
 [
   {
     "href": "",
