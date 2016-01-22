@@ -4,10 +4,11 @@
 
 [http://104.131.134.13:8000/](http://104.131.134.13:8000/)
 
-content format is application/link-format+json or application/collection+senml+json
-link-format+json is used for lin operations and collection+senl+json is for constructing 
-or inspecting items and links together. An index has only links but allows adding links
-with POST and modifying links with PATCH according to:
+The content formats used are application/link-format+json, application/senml+json (draft-01) and application/collection+senml+json.
+
+link-format+json is used for link operations and senml+json is used for data items and form items. collection+senl+json is for constructing or inspecting items and links together as a collection. 
+
+An index has only links but allows adding links with POST and modifying links with PATCH according to:
 
 [https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/](https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/)
 
@@ -64,10 +65,9 @@ So then you GET the form (in SenML content type for now...): GET http://104.131.
 
 {"bn": "/light/onOff/", "e": [{"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"}, "n": "change"}]}
 
-The form item retreived describes *how* to change the onoff: {"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"} which is by performing a method=POST to the resource at href=actuation constructed according to a template (TBD) using the content format ct=application/collection+senml+json
+The form item retrieved describes *how* to change onoff; which is by performing a method=POST to the resource at href=actuation constructed according to a template (TBD) using the content format ct=application/collection+senml+json
 
-
-here is the entire "onOff" resource representation in collection format. 
+Here is the entire "onOff" resource representation with links and items in collection format. 
 
 {"bn": "/light/onOff/", "e": [{"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"}, "n": "change"}], "l": [{"href": "", "rel": ["self"]}, {"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]}, {"rt": ["property", "currentstate"], "href": "currentState", "rel": "sub"}, {"rt": ["property", "targetstate"], "href": "targetState", "rel": "sub"}, {"rt": ["property", "delaytime"], "href": "delayTime", "rel": "sub"}]}
 
