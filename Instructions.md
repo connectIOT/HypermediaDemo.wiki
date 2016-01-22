@@ -18,38 +18,38 @@ Then you can use the relative reference returned to construct the URL for the ne
 
 GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and get links to its (subresource) capabilities:
 
-[
-  {
-    "href": "",
-    "rel": [
-      "self"
+    [
+      {
+        "href": "",
+        "rel": [
+          "self"
+        ]
+      },
+      {
+        "rt": [
+          "capability",
+          "onoff"
+        ],
+        "href": "onOff",
+        "rel": "sub"
+      },
+      {
+        "rt": [
+          "capability",
+          "colorhs"
+        ],
+        "href": "colorHS",
+        "rel": "sub"
+      },
+      {
+        "rt": [
+          "capability",
+          "brightness"
+        ],
+        "href": "brightness",
+        "rel": "sub"
+      }
     ]
-  },
-  {
-    "rt": [
-      "capability",
-      "onoff"
-    ],
-    "href": "onOff",
-    "rel": "sub"
-  },
-  {
-    "rt": [
-      "capability",
-      "colorhs"
-    ],
-    "href": "colorHS",
-    "rel": "sub"
-  },
-  {
-    "rt": [
-      "capability",
-      "brightness"
-    ],
-    "href": "brightness",
-    "rel": "sub"
-  }
-]
 
 Then we can GET http://104.131.134.13:8000/light/onOff/ (accept: application/link-format+json) and receive the following representation which contains links to property subresources and a link which points to a form. The link describes it as a ["form" "item"] {"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]} that can ["change" "action"] the context resource which is type onoff (self link should have the rt=onoff attrval) 
 
