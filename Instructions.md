@@ -15,7 +15,44 @@ For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: 
 
 [{"rt": ["light", "thing"], "href": "/light/"}]
 
-There is a meta-catalog example at thingschema.org that has an entry pointing to this index:
+Then you can use the relative reference returned to construct the URL for the next step"
+
+GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and get links to its (subresource) capabilities:
+
+[
+  {
+    "href": "",
+    "rel": [
+      "self"
+    ]
+  },
+  {
+    "rt": [
+      "capability",
+      "onoff"
+    ],
+    "href": "onOff",
+    "rel": "sub"
+  },
+  {
+    "rt": [
+      "capability",
+      "colorhs"
+    ],
+    "href": "colorHS",
+    "rel": "sub"
+  },
+  {
+    "rt": [
+      "capability",
+      "brightness"
+    ],
+    "href": "brightness",
+    "rel": "sub"
+  }
+]
+
+There is a meta-catalog example at thingschema.org that has an entry pointing to this index to bootstrap the discovery:
     {
       "href": "http://104.131.134.13:8000/index",
       "rt": "index",
