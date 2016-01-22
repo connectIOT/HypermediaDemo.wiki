@@ -52,6 +52,13 @@ GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and
   }
 ]
 
+Then we can GET http://104.131.134.13:8000/light/onOff/ (accept: application/link-format+json) and receive the following representation which contains links to property subresources and a link which points to a form. The link describes it as a ["form" "item"] {"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]} that can ["change" "action"] the context resource which is type onoff (self link should have the rt=onoff attrval) 
+
+The form item pointed to describes *how* to change the onoff: {"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"} which is by performing a method=POST to the resource at href=actuation constructed according to a template (TBD) using the content format ct=application/collection+senml+json
+
+here is the entire "onOff" resource representation in collection format. 
+
+{"bn": "/light/onOff/", "e": [{"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"}, "n": "change"}], "l": [{"href": "", "rel": ["self"]}, {"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]}, {"rt": ["property", "currentstate"], "href": "currentState", "rel": "sub"}, {"rt": ["property", "targetstate"], "href": "targetState", "rel": "sub"}, {"rt": ["property", "delaytime"], "href": "delayTime", "rel": "sub"}]}
 There is a meta-catalog example at thingschema.org that has an entry pointing to this index to bootstrap the discovery:
 
     {
