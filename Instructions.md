@@ -1,4 +1,4 @@
-### Resources used in the demo and instructions for setup and self-test
+## Resources used in the demo and instructions for setup and self-test
 
 ### Live Demo instance of a light thing with a discovery index. Read only please.
 
