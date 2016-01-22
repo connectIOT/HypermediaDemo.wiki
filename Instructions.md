@@ -120,7 +120,7 @@ If you use the schema, you might know ahead of time that you are looking for a "
       }
     ]
 
-So then you GET the form (in SenML content type for now...): GET http://104.131.134.13:8000/light/onOff/change (accept: application/senml+json)
+So then you GET the form (in SenML draft core-01 content format for now...): GET http://104.131.134.13:8000/light/onOff/change (accept: application/senml+json)
 
     {
       "bn": "/light/onOff/",
