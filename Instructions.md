@@ -60,10 +60,11 @@ If you use the schema, you might know ahead of time that you are looking for a "
 
 [{"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]}]
 
-So then you GET the form: 
+So then you GET the form (in SenML content type for now...): GET http://104.131.134.13:8000/light/onOff/change (accept: application/senml+json)
 
+{"bn": "/light/onOff/", "e": [{"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"}, "n": "change"}]}
 
-The form item pointed to describes *how* to change the onoff: {"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"} which is by performing a method=POST to the resource at href=actuation constructed according to a template (TBD) using the content format ct=application/collection+senml+json
+The form item retreived describes *how* to change the onoff: {"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"} which is by performing a method=POST to the resource at href=actuation constructed according to a template (TBD) using the content format ct=application/collection+senml+json
 
 
 here is the entire "onOff" resource representation in collection format. 
