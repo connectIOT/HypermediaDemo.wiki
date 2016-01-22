@@ -139,7 +139,69 @@ The form item retrieved describes *how* to change onoff; which is by performing 
 
 Here is the entire "onOff" resource representation with links and items in collection format. 
 
-{"bn": "/light/onOff/", "e": [{"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"}, "n": "change"}], "l": [{"href": "", "rel": ["self"]}, {"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]}, {"rt": ["property", "currentstate"], "href": "currentState", "rel": "sub"}, {"rt": ["property", "targetstate"], "href": "targetState", "rel": "sub"}, {"rt": ["property", "delaytime"], "href": "delayTime", "rel": "sub"}]}
+    {
+      "bn": "\/light\/onOff\/",
+      "e": [
+        {
+          "fv": {
+            "rel": "action",
+            "href": "actuation",
+            "template": [     
+            ],
+            "type": [
+              "change",
+              "action"
+            ],
+            "method": "POST",
+            "ct": "application\/collection+senml+json"
+          },
+          "n": "change"
+        }
+      ],
+      "l": [
+        {
+          "href": "",
+          "rel": [
+            "self"
+          ]
+        },
+        {
+          "rt": [
+            "action",
+            "change"
+          ],
+          "href": "change",
+          "rel": [
+            "form",
+            "item"
+          ]
+        },
+        {
+          "rt": [
+            "property",
+            "currentstate"
+          ],
+          "href": "currentState",
+          "rel": "sub"
+        },
+        {
+          "rt": [
+            "property",
+            "targetstate"
+          ],
+          "href": "targetState",
+          "rel": "sub"
+        },
+        {
+          "rt": [
+            "property",
+            "delaytime"
+          ],
+          "href": "delayTime",
+          "rel": "sub"
+        }
+      ]
+    }
 
 There is a meta-catalog example at thingschema.org that has an entry pointing to this index to bootstrap the discovery:
 
