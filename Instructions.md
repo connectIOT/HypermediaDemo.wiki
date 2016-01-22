@@ -1,5 +1,25 @@
 ### Resources used in the demo and instructions for setup and self-test
 
+### Live Demo instance of a light thing with a discovery index. Read only please.
+
+[http://104.131.134.13:8000/](http://104.131.134.13:8000/)
+
+content format is application/link-format+json or application/collection+senml+json
+link-format+json is used for lin operations and collection+senl+json is for constructing 
+or inspecting items and links together. An index has only links but allows adding links
+with POST and modifying links with PATCH according to:
+
+[https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/](https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/)
+
+    {
+      "href": "http://104.131.134.13:8000/index",
+      "rt": "index",
+      "ct": ["application/link-format+json", "application/collection+senml+json"]
+      "comment": "hypermedia demonstrator discovery"
+    }
+
+
+
 The toolkit can be downloaded from the github repository at:
 
 [Machine Hypermedia Toolkit source repository and installation instructions]
