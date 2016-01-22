@@ -117,7 +117,7 @@ Example light model: [http://thingschema.org/examples/lightmodel.jsonld](http://
 Example IPSO Smart Object constructor: [http://thingschema.org/examples/IPSO-rm.json](http://thingschema.org/examples/IPSO-rm.json)
 
 The JSON-LD Playground resource can be used to evaluate semantic graphs produced by these schemas and models. For example, to view a triples representation of the lighting model example, paste the URL for the light model example json file: http://thingschema.org/examples/lightmodel.jsonld into the URL box on the JSON-LD Playground page at: http://json-ld.org/playground/ and click the tab for N-Quads and the model is displayed. Note that this is the model for the live example above:
-
+>
 _:b0 <http://www.w3.org/2000/01/rdf-schema#Resource> _:b1 .
 _:b0 <http://www.w3.org/2000/01/rdf-schema#Resource> _:b18 .
 _:b0 <http://www.w3.org/2000/01/rdf-schema#label> "light" .
