@@ -1,6 +1,6 @@
 ## Instructions and HATEOAS Discovery Tutorial
 
-### Live Demo instance of a light thing with a discovery index. Read only please.
+### Live Demo instance of a light thing with a discovery index. Read-Only access to the demo, please.
 
 [http://104.131.134.13:8000/](http://104.131.134.13:8000/)
 
