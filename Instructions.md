@@ -19,8 +19,7 @@ Then you can use the relative reference returned to construct the URL for the ne
 
 GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and get links to its (subresource) capabilities:
 
-{
- [
+[
   {
     "href": "",
     "rel": [
@@ -51,8 +50,7 @@ GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and
     "href": "brightness",
     "rel": "sub"
   }
- ]
-}
+]
 
 There is a meta-catalog example at thingschema.org that has an entry pointing to this index to bootstrap the discovery:
 
