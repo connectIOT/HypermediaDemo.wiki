@@ -59,7 +59,7 @@ GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and
       }
     ]
 
-Then we can GET http://104.131.134.13:8000/light/onOff/ (accept: application/link-format+json) and receive the following representation which contains links to property subresources and a link which points to a form. The link describes it as a ["form" "item"] {"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]} that can ["change" "action"] the context resource which is type onoff (self link should have the rt=onoff attrval) 
+Then we can GET http://104.131.134.13:8000/light/onOff/ (accept: application/link-format+json) and receive the following representation which contains links to property subresources and a link which points to a form. The link describes it as a ["form" "item"] that can ["change" "action"] the context resource which is type onoff (self link should have the rt=onoff attrval) 
 
     [
       {
