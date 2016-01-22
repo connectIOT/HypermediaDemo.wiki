@@ -70,6 +70,7 @@ The form item retreived describes *how* to change the onoff: {"fv": {"rel": "act
 here is the entire "onOff" resource representation in collection format. 
 
 {"bn": "/light/onOff/", "e": [{"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"}, "n": "change"}], "l": [{"href": "", "rel": ["self"]}, {"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]}, {"rt": ["property", "currentstate"], "href": "currentState", "rel": "sub"}, {"rt": ["property", "targetstate"], "href": "targetState", "rel": "sub"}, {"rt": ["property", "delaytime"], "href": "delayTime", "rel": "sub"}]}
+
 There is a meta-catalog example at thingschema.org that has an entry pointing to this index to bootstrap the discovery:
 
     {
@@ -80,8 +81,8 @@ There is a meta-catalog example at thingschema.org that has an entry pointing to
     }
 
 
-
-The toolkit can be downloaded from the github repository at:
+### Machine Hypermedia Toolkit
+The toolkit is written in python and is Apache 2 licenced. It can be downloaded from the github repository at:
 
 [Machine Hypermedia Toolkit source repository and installation instructions]
 (https://github.com/connectIOT/MachineHypermediaToolkit)
