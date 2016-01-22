@@ -98,7 +98,19 @@ Then we can GET http://104.131.134.13:8000/light/onOff/ (accept: application/lin
     ]
 If you use the schema, you might know ahead of time that you are looking for a "change" ;-) so you could just ask for it: GET http://104.131.134.13:8000/light/onOff/?rt=change and get the link you are seeking: 
 
-[{"rt": ["action", "change"], "href": "change", "rel": ["form", "item"]}]
+    [
+      {
+        "rt": [
+          "action",
+          "change"
+        ],
+        "href": "change",
+        "rel": [
+          "form",
+          "item"
+        ]
+      }
+    ]
 
 So then you GET the form (in SenML content type for now...): GET http://104.131.134.13:8000/light/onOff/change (accept: application/senml+json)
 
