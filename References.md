@@ -9,7 +9,7 @@
 [Article describing how the hypermedia and content formats work]
 (http://iot-datamodels.blogspot.com/2015/10/hypermedia-design-for-machine-interfaces.html)
 
-### Reference Resources
+### References
 
 [CoRE Interfaces (Hypermedia Collection)]
 (https://datatracker.ietf.org/doc/draft-ietf-core-interfaces/)
