@@ -12,7 +12,15 @@ An index has only links but allows adding links with POST and modifying links wi
 
 For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: application/link-format+json) and get a link to a thing:
 
-  [{"rt": ["light", "thing"], "href": "/light/"}]
+    [
+      {
+        "rt": [
+          "light",
+          "thing"
+        ],
+        "href": "/light/"
+      }
+    ]
 
 Then you can use the relative reference returned to construct the URL for the next step"
 
@@ -115,7 +123,7 @@ If you use the schema, you might know ahead of time that you are looking for a "
 So then you GET the form (in SenML content type for now...): GET http://104.131.134.13:8000/light/onOff/change (accept: application/senml+json)
 
     {
-      "bn": "\/light\/onOff\/",
+      "bn": "/light/onOff/",
       "e": [
         {
           "fv": {
@@ -128,7 +136,7 @@ So then you GET the form (in SenML content type for now...): GET http://104.131.
               "action"
             ],
             "method": "POST",
-            "ct": "application\/collection+senml+json"
+            "ct": "application/collection+senml+json"
           },
           "n": "change"
         }
@@ -140,7 +148,7 @@ The form item retrieved describes *how* to change onoff; which is by performing 
 Here is the entire "onOff" resource representation with links and items in collection format. 
 
     {
-      "bn": "\/light\/onOff\/",
+      "bn": "/light/onOff/",
       "e": [
         {
           "fv": {
@@ -153,7 +161,7 @@ Here is the entire "onOff" resource representation with links and items in colle
               "action"
             ],
             "method": "POST",
-            "ct": "application\/collection+senml+json"
+            "ct": "application/collection+senml+json"
           },
           "n": "change"
         }
