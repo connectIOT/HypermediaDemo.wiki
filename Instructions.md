@@ -53,6 +53,7 @@ GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and
 ]
 
 There is a meta-catalog example at thingschema.org that has an entry pointing to this index to bootstrap the discovery:
+
     {
       "href": "http://104.131.134.13:8000/index",
       "rt": "index",
