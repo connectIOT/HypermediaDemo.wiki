@@ -1,4 +1,4 @@
-## Resources used in the demo and instructions for setup and self-test
+## Instructions and HATEOAS Discovery Tutorial
 
 ### Live Demo instance of a light thing with a discovery index. Read only please.
 
