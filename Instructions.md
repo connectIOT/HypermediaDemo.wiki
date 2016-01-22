@@ -114,7 +114,26 @@ If you use the schema, you might know ahead of time that you are looking for a "
 
 So then you GET the form (in SenML content type for now...): GET http://104.131.134.13:8000/light/onOff/change (accept: application/senml+json)
 
-{"bn": "/light/onOff/", "e": [{"fv": {"rel": "action", "href": "actuation", "template": [], "type": ["change", "action"], "method": "POST", "ct": "application/collection+senml+json"}, "n": "change"}]}
+    {
+      "bn": "\/light\/onOff\/",
+      "e": [
+        {
+          "fv": {
+            "rel": "action",
+            "href": "actuation",
+            "template": [
+            ],
+            "type": [
+              "change",
+              "action"
+            ],
+            "method": "POST",
+            "ct": "application\/collection+senml+json"
+          },
+          "n": "change"
+        }
+      ]
+    }
 
 The form item retrieved describes *how* to change onoff; which is by performing a method=POST to the resource at href=actuation constructed according to a template (TBD) using the content format ct=application/collection+senml+json
 
