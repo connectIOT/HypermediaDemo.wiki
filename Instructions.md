@@ -10,6 +10,8 @@ link-format+json is used for link operations and senml+json is used for data ite
 
 An index has only links but allows adding links with POST and modifying links with PATCH according to [CoRE Resource Directory](https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/)
 
+If you want to follow along, any REST client should be suitable. I use a chrome plugin called "Advanced REST Client".
+
 For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: application/link-format+json) and get a link to a thing:
 
     [
