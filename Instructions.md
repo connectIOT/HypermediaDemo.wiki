@@ -13,7 +13,7 @@ with POST and modifying links with PATCH according to:
 
 For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: application/link-format+json) and get a link to a thing:
 
-[{"rt": ["light", "thing"], "href": "/light/"}]
+  [{"rt": ["light", "thing"], "href": "/light/"}]
 
 Then you can use the relative reference returned to construct the URL for the next step"
 
