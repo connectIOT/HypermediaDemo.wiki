@@ -116,6 +116,71 @@ Example light model: [http://thingschema.org/examples/lightmodel.jsonld](http://
 
 Example IPSO Smart Object constructor: [http://thingschema.org/examples/IPSO-rm.json](http://thingschema.org/examples/IPSO-rm.json)
 
+The JSON-LD Playground resource can be used to evaluate semantic graphs produced by these schemas and models. For example, to view a triples representation of the lighting model example, paste the URL for the light model example json file: http://thingschema.org/examples/lightmodel.jsonld into the URL box on the JSON-LD Playground page at: http://json-ld.org/playground/ and click the tab for N-Quads and the model is displayed. Note that this is the model for the live example above:
+
+_:b0 <http://www.w3.org/2000/01/rdf-schema#Resource> _:b1 .
+_:b0 <http://www.w3.org/2000/01/rdf-schema#Resource> _:b18 .
+_:b0 <http://www.w3.org/2000/01/rdf-schema#label> "light" .
+_:b1 <http://thingschema.org/name> "light" .
+_:b1 <http://thingschema.org/schema#hasCapability> _:b2 .
+_:b1 <http://thingschema.org/schema#hasCapability> _:b7 .
+_:b1 <http://thingschema.org/schema#hasCapability> _:b9 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/light> .
+_:b10 <http://thingschema.org/name> "change" .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/change> .
+_:b11 <http://thingschema.org/name> "move" .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/move> .
+_:b12 <http://thingschema.org/name> "step" .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/step> .
+_:b13 <http://thingschema.org/name> "currentBrightness" .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/currentbrightness> .
+_:b14 <http://thingschema.org/name> "targetBrightness" .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/targetbrightness> .
+_:b15 <http://thingschema.org/name> "moveBrightness" .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/movebrightness> .
+_:b16 <http://thingschema.org/name> "stepBrightness" .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/stepbrightness> .
+_:b17 <http://thingschema.org/name> "transitionTime" .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/transitiontime> .
+_:b18 <http://thingschema.org/name> "index" .
+_:b18 <http://thingschema.org/schema#hasLink> _:b19 .
+_:b18 <http://thingschema.org/schema#hasLink> _:b20 .
+_:b18 <http://thingschema.org/schema#hasLink> _:b21 .
+_:b18 <http://thingschema.org/schema#hasLink> _:b22 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/index> .
+_:b19 <http://thingschema.org/schema#href> "/light" .
+_:b2 <http://thingschema.org/name> "onOff" .
+_:b2 <http://thingschema.org/schema#hasAction> _:b3 .
+_:b2 <http://thingschema.org/schema#hasProperty> _:b4 .
+_:b2 <http://thingschema.org/schema#hasProperty> _:b5 .
+_:b2 <http://thingschema.org/schema#hasProperty> _:b6 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/onoff> .
+_:b20 <http://thingschema.org/schema#href> "/light/onOff" .
+_:b21 <http://thingschema.org/schema#href> "/light/brightness" .
+_:b22 <http://thingschema.org/schema#href> "/light/colorHS" .
+_:b3 <http://thingschema.org/name> "change" .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/change> .
+_:b4 <http://thingschema.org/name> "currentState" .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/currentstate> .
+_:b5 <http://thingschema.org/name> "targetState" .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/targetstate> .
+_:b6 <http://thingschema.org/name> "delayTime" .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/delaytime> .
+_:b7 <http://thingschema.org/name> "colorHS" .
+_:b7 <http://thingschema.org/schema#hasAction> _:b8 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/colorhs> .
+_:b8 <http://thingschema.org/name> "change" .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/change> .
+_:b9 <http://thingschema.org/name> "brightness" .
+_:b9 <http://thingschema.org/schema#hasAction> _:b10 .
+_:b9 <http://thingschema.org/schema#hasAction> _:b11 .
+_:b9 <http://thingschema.org/schema#hasAction> _:b12 .
+_:b9 <http://thingschema.org/schema#hasProperty> _:b13 .
+_:b9 <http://thingschema.org/schema#hasProperty> _:b14 .
+_:b9 <http://thingschema.org/schema#hasProperty> _:b15 .
+_:b9 <http://thingschema.org/schema#hasProperty> _:b16 .
+_:b9 <http://thingschema.org/schema#hasProperty> _:b17 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/brightness> .
 
 
 [(Home)](https://github.com/connectIOT/HypermediaDemo/wiki)
