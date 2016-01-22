@@ -117,23 +117,23 @@ Example light model: [http://thingschema.org/examples/lightmodel.jsonld](http://
 Example IPSO Smart Object constructor: [http://thingschema.org/examples/IPSO-rm.json](http://thingschema.org/examples/IPSO-rm.json)
 
 The JSON-LD Playground resource can be used to evaluate semantic graphs produced by these schemas and models. For example, to view a triples representation of the lighting model example, paste the URL for the light model example json file: http://thingschema.org/examples/lightmodel.jsonld into the URL box on the JSON-LD Playground page at: http://json-ld.org/playground/ and click the tab for N-Quads and the model is displayed. Note that this is the model for the live example above:
->
-_:b0 <http://www.w3.org/2000/01/rdf-schema#Resource> _:b1 .
-_:b0 <http://www.w3.org/2000/01/rdf-schema#Resource> _:b18 .
-_:b0 <http://www.w3.org/2000/01/rdf-schema#label> "light" .
-_:b1 <http://thingschema.org/name> "light" .
-_:b1 <http://thingschema.org/schema#hasCapability> _:b2 .
-_:b1 <http://thingschema.org/schema#hasCapability> _:b7 .
-_:b1 <http://thingschema.org/schema#hasCapability> _:b9 .
-_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/light> .
-_:b10 <http://thingschema.org/name> "change" .
-_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/change> .
-_:b11 <http://thingschema.org/name> "move" .
-(...)
-_:b9 <http://thingschema.org/schema#hasProperty> _:b15 .
-_:b9 <http://thingschema.org/schema#hasProperty> _:b16 .
-_:b9 <http://thingschema.org/schema#hasProperty> _:b17 .
-_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/brightness> .
+
+    _:b0 <http://www.w3.org/2000/01/rdf-schema#Resource> _:b1 .
+    _:b0 <http://www.w3.org/2000/01/rdf-schema#Resource> _:b18 .
+    _:b0 <http://www.w3.org/2000/01/rdf-schema#label> "light" .
+    _:b1 <http://thingschema.org/name> "light" .
+    _:b1 <http://thingschema.org/schema#hasCapability> _:b2 .
+    _:b1 <http://thingschema.org/schema#hasCapability> _:b7 .
+    _:b1 <http://thingschema.org/schema#hasCapability> _:b9 .
+    _:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/light> .
+    _:b10 <http://thingschema.org/name> "change" .
+    _:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/change> .
+    _:b11 <http://thingschema.org/name> "move" .
+    (...)
+    _:b9 <http://thingschema.org/schema#hasProperty> _:b15 .
+    _:b9 <http://thingschema.org/schema#hasProperty> _:b16 .
+    _:b9 <http://thingschema.org/schema#hasProperty> _:b17 .
+    _:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/brightness> .
 
 
 [(Home)](https://github.com/connectIOT/HypermediaDemo/wiki)
