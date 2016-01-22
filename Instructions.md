@@ -8,9 +8,7 @@ The content formats used are application/link-format+json, application/senml+jso
 
 link-format+json is used for link operations and senml+json is used for data items and form items. collection+senl+json is for constructing or inspecting items and links together as a collection. 
 
-An index has only links but allows adding links with POST and modifying links with PATCH according to:
-
-[https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/](https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/)
+An index has only links but allows adding links with POST and modifying links with PATCH according to [CoRE Resource Directory/](https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/)
 
 For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: application/link-format+json) and get a link to a thing:
 
