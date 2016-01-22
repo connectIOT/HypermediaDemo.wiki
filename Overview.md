@@ -31,5 +31,4 @@ The demonstrator and toolkit includes a system level framework of tools to demon
 * Normalizes between HTTP and CoAP REST protocols, adds REST layer to websockets, MQTT
 * Enables web linking across different protocols 
 
-### More Resources
-[(Index of resources)](https://github.com/connectIOT/HypermediaDemo/wiki/Resources)
+[(Home)](https://github.com/connectIOT/HypermediaDemo/wiki)
