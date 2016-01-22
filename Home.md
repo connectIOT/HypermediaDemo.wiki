@@ -1,1 +1,2 @@
-Welcome to the HypermediaDemo wiki!
+[Resources and instructions]
+[References]
