@@ -11,6 +11,11 @@ with POST and modifying links with PATCH according to:
 
 [https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/](https://datatracker.ietf.org/doc/draft-ietf-core-resource-directory/)
 
+For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: application/link-format+json) and get a link to a thing:
+
+[{"rt": ["light", "thing"], "href": "/light/"}]
+
+There is a meta-catalog example at thingschema.org that has an entry pointing to this index:
     {
       "href": "http://104.131.134.13:8000/index",
       "rt": "index",
