@@ -222,13 +222,6 @@ There is a meta-catalog example at thingschema.org that has an entry pointing to
       "comment": "hypermedia demonstrator discovery"
     }
 
-
-### Machine Hypermedia Toolkit
-The toolkit is written in python and is Apache 2 licenced. It can be downloaded from the github repository at:
-
-[Machine Hypermedia Toolkit source repository and installation instructions]
-(https://github.com/connectIOT/MachineHypermediaToolkit)
-
 ### Public resource at thingschema.org
 
 There is a public resource for hosting the schema and JSON-LD context files.
@@ -279,5 +272,10 @@ The JSON-LD Playground resource can be used to evaluate semantic graphs produced
     _:b9 <http://thingschema.org/schema#hasProperty> _:b17 .
     _:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://thingschema.org/brightness> .
 
+### Machine Hypermedia Toolkit
+The toolkit is written in python and is Apache 2 licenced. It can be downloaded from the github repository at:
+
+[Machine Hypermedia Toolkit source repository and installation instructions]
+(https://github.com/connectIOT/MachineHypermediaToolkit)
 
 [(Home)](https://github.com/connectIOT/HypermediaDemo/wiki)
