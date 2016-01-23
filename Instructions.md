@@ -4,6 +4,8 @@
 
 [http://104.131.134.13:8000/](http://104.131.134.13:8000/)
 
+### Update: the host was locked out by my provider due to excess traffic. I have another instance spun up but since I'm not sure what happened I will give the IP address out on request only. Sorry...
+
 The content formats used are application/link-format+json, application/senml+json (draft-01) and application/collection+senml+json.
 
 link-format+json is used for link operations and senml+json is used for data items and form items. collection+senl+json is for constructing or inspecting items and links together as a collection. 
