@@ -2,7 +2,7 @@
 
 ### Live Demo instance of a light thing with a discovery index. Read-Only access to the demo, please.
 
-[http://104.131.134.13:8000/](http://104.131.134.13:8000/)
+[http://162.243.62.216:8000/](http://162.243.62.216:8000/)
 
 ### Update: the host was locked out by my provider due to excess traffic. I have another instance spun up but since I'm not sure what happened I will give the IP address out on request only. Sorry...
 
@@ -14,7 +14,7 @@ An index has only links but allows adding links with POST and modifying links wi
 
 If you want to follow along, any REST client should be suitable. I use a chrome plugin called "Advanced REST Client".
 
-For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: application/link-format+json) and get a link to a thing:
+For example, you can do: GET http://162.243.62.216:8000/index?rt=thing (accept: application/link-format+json) and get a link to a thing:
 
     [
       {
@@ -28,7 +28,7 @@ For example, you can do: GET http://104.131.134.13:8000/index?rt=thing (accept: 
 
 Then you can use the relative reference returned to construct the URL for the next step"
 
-GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and get links to its (subresource) capabilities:
+GET http://162.243.62.216:8000/light/ (accept: application/link-format+json) and get links to its (subresource) capabilities:
 
     [
       {
@@ -63,7 +63,7 @@ GET http://104.131.134.13:8000/light/ (accept: application/link-format+json) and
       }
     ]
 
-Then we can GET http://104.131.134.13:8000/light/onOff/ (accept: application/link-format+json) and receive the following representation which contains links to property subresources and a link which points to a form. The link describes it as a ["form" "item"] that can do a ["change" "action"] on the context resource which is type onoff (self link should have the rt=onoff attrval) 
+Then we can GET http://162.243.62.216:8000/light/onOff/ (accept: application/link-format+json) and receive the following representation which contains links to property subresources and a link which points to a form. The link describes it as a ["form" "item"] that can do a ["change" "action"] on the context resource which is type onoff (self link should have the rt=onoff attrval) 
 
     [
       {
@@ -108,7 +108,7 @@ Then we can GET http://104.131.134.13:8000/light/onOff/ (accept: application/lin
         "rel": "sub"
       }
     ]
-If you use the schema, you might know ahead of time that you are looking for a "change" ;-) so you could just ask for it: GET http://104.131.134.13:8000/light/onOff/?rt=change and get the link you are seeking: 
+If you use the schema, you might know ahead of time that you are looking for a "change" ;-) so you could just ask for it: GET http://162.243.62.216:8000/light/onOff/?rt=change and get the link you are seeking: 
 
     [
       {
@@ -124,7 +124,7 @@ If you use the schema, you might know ahead of time that you are looking for a "
       }
     ]
 
-So then you GET the form (in SenML draft core-01 content format for now...): GET http://104.131.134.13:8000/light/onOff/change (accept: application/senml+json)
+So then you GET the form (in SenML draft core-01 content format for now...): GET http://162.243.62.216:8000/light/onOff/change (accept: application/senml+json)
 
     {
       "bn": "/light/onOff/",
@@ -218,7 +218,7 @@ Here is the entire "onOff" resource representation with links and items in colle
 There is a meta-catalog example at thingschema.org that has an entry pointing to this index to bootstrap the discovery:
 
     {
-      "href": "http://104.131.134.13:8000/index",
+      "href": "http://162.243.62.216:8000/index",
       "rt": "index",
       "ct": ["application/link-format+json", "application/collection+senml+json"]
       "comment": "hypermedia demonstrator discovery"
