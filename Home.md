@@ -6,6 +6,8 @@ This is a resource to explain the Machine Hypermedia Toolkit and provide a refer
 
 [Overview](https://github.com/connectIOT/HypermediaDemo/wiki/Overview)
 
+[Demonstrations](https://github.com/connectIOT/HypermediaDemo/wiki/Demonstrations)
+
 [Resources and instructions](https://github.com/connectIOT/HypermediaDemo/wiki/Instructions)
 
 [References](https://github.com/connectIOT/HypermediaDemo/wiki/References)
