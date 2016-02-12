@@ -25,7 +25,7 @@ python setup.py develop
 (sudo) python setup.py install
 
 ## Demonstration of stepwise discovery using a semantic filter driving a HATEOAS state machine 
-The following command will create a Thing Object Model (TOM) in your local instance and populate it by discovering remote resources on a pre-hosted test server. The demo will then set the value of a resource model in the TOM to simulate interacting with the remote resource using the Web of Things property abstraction (get/set).
+The following command will create a Thing Object Model (TOM) in your local instance and populate it by discovering remote resources on a pre-configured test server. The demo will then get and set the value of a remote resource using the TOM binding to the Web of Things Interaction Model Property abstraction (get/set).
 
 The command:
 
