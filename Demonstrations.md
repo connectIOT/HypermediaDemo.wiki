@@ -34,7 +34,7 @@ python MachineHypermediaToolkit/test/ThingObjectModel.py
 will run the TOM module self-test, which currently uses a test template to discover and label resources starting at 
 http://162.243.62.216:8000/index/
 
-The current discovery URI will be displayed along with created nodes from discovered resources. Finally, a resource node in the TOM which represents a modeled Property is interacted with using it's discovery label using the Property methods get and set.
+The current discovery URI will be displayed along with created nodes from discovered resources. Finally, a resource node in the TOM which represents a modeled Property is interacted with using it's discovery label and the Property methods get and set. The state of the server is updated when the TOM is updated, and the TOM is updated when the server is read on get.
 
 ## Test server and client
 Test using these 2 commands. Start a local instance of the server, then run the Resource Constructor self-test, which creates and inspects a set of resources on the server:
